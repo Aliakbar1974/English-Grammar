@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122128022625435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122128824267435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -44,14 +44,15 @@ function playSound(soundName) {
 
 
 
+
 const quizData = [
   {
     id: "ADJ081",
-    question: "Which is a demonstrative adjective?",
+    question: "Which word can be used as a demonstrative adjective?",
     options: ["Beautiful", "Much", "This", "Five"],
     answer: 2,
-    explanation: "“This” is a demonstrative adjective when it is used before a singular noun to point out something nearby.",
-    example: "This pen is mine. Here, “this” points to a particular pen."
+    explanation: "“This” can be used as a demonstrative adjective when it comes before a singular noun to point out something nearby.",
+    example: "This pen is mine. Here, “this” modifies the noun “pen.”"
   },
   {
     id: "ADJ082",
@@ -80,8 +81,8 @@ const quizData = [
   {
     id: "ADJ085",
     question: "Which word is used before a singular noun to indicate something far away?",
-    options: ["This", "These", "That", "Those"],
-    answer: 2,
+    options: ["This", "That", "These", "Those"],
+    answer: 1,
     explanation: "“That” is used before a singular noun to point to something far away.",
     example: "That building is tall. The word “that” points to a distant building."
   },
@@ -104,8 +105,8 @@ const quizData = [
   {
     id: "ADJ088",
     question: "“These flowers are beautiful.” “These” is a—",
-    options: ["Noun", "Verb", "Adverb", "Demonstrative adjective"],
-    answer: 3,
+    options: ["Noun", "Verb", "Demonstrative adjective", "Adverb"],
+    answer: 2,
     explanation: "“These” is a demonstrative adjective because it points to the noun “flowers.”",
     example: "These books are useful. Here, “these” modifies “books.”"
   },
@@ -146,40 +147,50 @@ const quizData = [
   {
     id: "ADJ092",
     question: "Which demonstrative adjective refers to plural things nearby?",
-    options: ["This", "That", "Those", "These"],
-    answer: 3,
+    options: ["These", "This", "That", "Those"],
+    answer: 0,
     explanation: "“These” refers to plural things that are near the speaker.",
     example: "These apples are fresh. The word “these” indicates nearby apples."
   },
   {
     id: "ADJ093",
     question: "Which demonstrative adjective refers to plural things far away?",
-    options: ["Those", "This", "That", "These"],
-    answer: 0,
+    options: ["This", "Those", "That", "These"],
+    answer: 1,
     explanation: "“Those” refers to plural things that are far from the speaker.",
     example: "Those houses are very old. The word “those” points to distant houses."
   },
   {
     id: "ADJ094",
-    question: "Which is correct?",
-    options: ["This books", "These book", "This books are", "These books"],
-    answer: 3,
+    question: "Which phrase is grammatically correct?",
+    options: [
+      "This books",
+      "These book",
+      "These books",
+      "This books are"
+    ],
+    answer: 2,
     explanation: "“These” must be used with a plural noun. Therefore, “These books” is correct.",
-    example: "These chairs are comfortable. Both “these” and “chairs” are plural."
+    example: "These chairs are comfortable. “These” is used with the plural noun “chairs.”"
   },
   {
     id: "ADJ095",
-    question: "Which is correct?",
-    options: ["That boys", "Those boy", "That boy", "Those boy is"],
-    answer: 2,
+    question: "Which phrase is grammatically correct?",
+    options: [
+      "That boy",
+      "That boys",
+      "Those boy",
+      "Those boy is"
+    ],
+    answer: 0,
     explanation: "“That” is used with a singular noun. Therefore, “That boy” is correct.",
     example: "That girl is intelligent. The singular noun “girl” is used with “that.”"
   },
   {
     id: "ADJ096",
     question: "“Those mountains are high.” The demonstrative adjective is—",
-    options: ["mountains", "high", "Those", "are"],
-    answer: 2,
+    options: ["mountains", "high", "are", "Those"],
+    answer: 3,
     explanation: "“Those” is the demonstrative adjective because it points to the noun “mountains.”",
     example: "These trees are tall. Here, “these” is the demonstrative adjective."
   },
@@ -209,10 +220,10 @@ const quizData = [
   },
   {
     id: "ADJ100",
-    question: "Which pair contains demonstrative adjectives?",
+    question: "Which pair contains words that can be used as demonstrative adjectives?",
     options: ["Much, many", "Good, better", "First, second", "This, that"],
     answer: 3,
-    explanation: "“This” and “that” are demonstrative adjectives when they are used before nouns.",
+    explanation: "“This” and “that” can be used as demonstrative adjectives when they come before nouns.",
     example: "This car is fast, but that car is faster. Both “this” and “that” modify nouns."
   }
 ];
