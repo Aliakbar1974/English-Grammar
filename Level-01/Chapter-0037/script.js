@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122128966947435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122129252709435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -107,18 +107,18 @@ const quizData = [
     example: "Which pen do you want? Here, “which” is used before “pen” to ask about a choice."
   },
   {
-    id: "ADJ128",
-    question: "Which sentence is correct?",
-    options: [
-      "Which is pen yours?",
-      "Which yours pen?",
-      "Which pen is yours?",
-      "Which is your pen?"
-    ],
-    answer: 2,
-    explanation: "“Which pen is yours?” is correct because “which” comes before the noun “pen” to ask about a choice.",
-    example: "Which book is yours? This sentence also uses “which” before a noun."
-  },
+  id: "ADJ128",
+  question: "Which sentence uses “which” as an interrogative adjective?",
+  options: [
+    "Which is pen yours?",
+    "Which yours pen?",
+    "Which pen is yours?",
+    "Which is your pen?"
+  ],
+  answer: 2,
+  explanation: "In “Which pen is yours?”, “which” comes before the noun “pen” and functions as an interrogative adjective. In “Which is your pen?”, “which” functions as an interrogative pronoun.",
+  example: "Which book is yours? Here, “which” modifies the noun “book.”"
+},
   {
     id: "ADJ129",
     question: "“What colour do you like?” “What” modifies—",
