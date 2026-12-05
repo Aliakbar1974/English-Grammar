@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122129252709435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122129406945435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -41,7 +41,6 @@ function playSound(soundName) {
 // QUIZ DATA
 // answer: 0 = A, 1 = B, 2 = C, 3 = D
 // ============================================================
-
 
 
 
@@ -172,9 +171,6 @@ const quizData = [
     example: "She enjoys Japanese music. “Japanese” is capitalized, but “music” is not."
   }
 ];
-
-
-
 
 // ============================================================
 // GLOBAL VARIABLES
