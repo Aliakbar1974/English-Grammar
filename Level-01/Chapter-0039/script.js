@@ -3,14 +3,14 @@
 
 // ============================================================
 // ENGLISH GRAMMAR QUIZ 39
-// Topic: Adjectives
+// Topic: Degrees of Comparison
 // 25 Questions | Learning Mode + Exam Mode
 // 15 Seconds per Question
 // ============================================================
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122129406945435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122129802201435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
