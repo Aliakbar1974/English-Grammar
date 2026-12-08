@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122129802201435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122129940207435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -50,7 +50,7 @@ const quizData = [
     question: "The comparative form of “large” is—",
     options: ["Largest", "Larger", "More large", "Largger"],
     answer: 1,
-    explanation: "এক অক্ষরবিশিষ্ট অনেক adjective-এর শেষে -er যোগ করে comparative form তৈরি করা হয়। তাই Large-এর comparative form হলো Larger।",
+    explanation: "যেসব adjective-এর শেষে silent e থাকে, সেগুলোর comparative form তৈরিতে e-এর পরে শুধু -r যোগ করা হয়। তাই Large-এর comparative form হলো Larger।",
     example: "This room is larger than that one."
   },
   {
@@ -58,7 +58,7 @@ const quizData = [
     question: "The superlative form of “large” is—",
     options: ["Larger", "Most large", "Larggest", "Largest"],
     answer: 3,
-    explanation: "Large-এর superlative form তৈরি করতে শেষে -est যোগ করা হয়। তাই সঠিক রূপ হলো Largest।",
+    explanation: "যেসব adjective-এর শেষে silent e থাকে, সেগুলোর superlative form তৈরিতে e-এর পরে -st যোগ করা হয়। তাই Large-এর superlative form হলো Largest।",
     example: "This is the largest room in the house."
   },
   {
@@ -123,7 +123,7 @@ const quizData = [
     options: ["More tall", "Tallest than", "Most taller", "Taller"],
     answer: 3,
     explanation: "Tall-এর comparative form হলো Taller। দুটি ব্যক্তি বা বস্তুর তুলনা করতে Taller than ব্যবহার করা হয়।",
-    example: "A train is faster than a bicycle, but a building can be taller than a house."
+    example: "This building is taller than that one."
   },
   {
     id: "ADJ186",
