@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122129940207435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122130390393435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -176,9 +176,6 @@ const quizData = [
     example: "She gave an excellent answer."
   }
 ];
-
-
-
 
 // ============================================================
 // GLOBAL VARIABLES
