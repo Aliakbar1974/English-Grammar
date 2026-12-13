@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122130390393435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122130680079435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -43,15 +43,16 @@ function playSound(soundName) {
 // ============================================================
 
 
+
 const quizData = [
   {
     id: "VER001",
     question: "Which word is a verb in the sentence “Rahim plays football”?",
     options: [
       "football",
-      "Rahim",
+      "the",
       "plays",
-      "the"
+      "Rahim"
     ],
     answer: 2,
     explanation: "Plays হলো verb বা ক্রিয়া। এটি Rahim-এর কাজ বা কার্যকলাপ প্রকাশ করছে।",
@@ -61,18 +62,18 @@ const quizData = [
     id: "VER002",
     question: "A verb generally expresses—",
     options: [
+      "An action, state, or occurrence",
       "Only a person",
       "Only a place",
-      "Only a quality",
-      "An action, state, or occurrence"
+      "Only a quality"
     ],
-    answer: 3,
+    answer: 0,
     explanation: "Verb সাধারণত কোনো কাজ, অবস্থা বা ঘটনা প্রকাশ করে। যেমন: run (কাজ), know (অবস্থা), happen (ঘটনা)।",
     example: "She writes a letter every day."
   },
   {
     id: "VER003",
-    question: "Which word is a verb?",
+    question: "Which word is commonly used as a verb expressing an action?",
     options: [
       "Beautiful",
       "Quickly",
@@ -88,11 +89,11 @@ const quizData = [
     question: "Identify the verb in “The baby sleeps.”",
     options: [
       "The",
-      "baby",
       "None",
-      "sleeps"
+      "sleeps",
+      "baby"
     ],
-    answer: 3,
+    answer: 2,
     explanation: "Sleeps হলো verb, কারণ এটি শিশুটির ঘুমানোর কাজ বা অবস্থা প্রকাশ করছে।",
     example: "The baby sleeps peacefully."
   },
@@ -101,12 +102,12 @@ const quizData = [
     question: "Which sentence contains a verb?",
     options: [
       "A beautiful flower",
-      "The tall boy",
       "She sings well.",
+      "The tall boy",
       "A red car"
     ],
-    answer: 2,
-    explanation: "She sings well বাক্যে sings হলো verb। এটি গান গাওয়ার কাজ প্রকাশ করে। অন্যগুলো অসম্পূর্ণ noun phrase।",
+    answer: 1,
+    explanation: "She sings well বাক্যে sings হলো verb। এটি গান গাওয়ার কাজ প্রকাশ করে। অন্যগুলো noun phrase, যেখানে কোনো finite verb নেই।",
     example: "He reads books regularly."
   },
   {
@@ -115,10 +116,10 @@ const quizData = [
     options: [
       "They",
       "English",
-      "the",
-      "study"
+      "study",
+      "the"
     ],
-    answer: 3,
+    answer: 2,
     explanation: "Study হলো verb, যা পড়াশোনা করার কাজ প্রকাশ করে। They হলো pronoun এবং English হলো noun।",
     example: "We study English every morning."
   },
@@ -126,12 +127,12 @@ const quizData = [
     id: "VER007",
     question: "Which word is NOT a verb?",
     options: [
+      "Clever",
       "Write",
       "Read",
-      "Speak",
-      "Clever"
+      "Speak"
     ],
-    answer: 3,
+    answer: 0,
     explanation: "Clever একটি adjective, যা কারও বুদ্ধিমত্তার গুণ প্রকাশ করে। Write, read এবং speak হলো verb।",
     example: "The clever boy solves the problem."
   },
@@ -150,27 +151,27 @@ const quizData = [
   },
   {
     id: "VER009",
-    question: "Which word expresses an action?",
+    question: "In “The boy can jump high,” which word expresses an action?",
     options: [
-      "Jump",
-      "Book",
-      "Beautiful",
-      "School"
+      "can",
+      "high",
+      "boy",
+      "jump"
     ],
-    answer: 0,
-    explanation: "Jump একটি verb, যা লাফ দেওয়ার কাজ প্রকাশ করে। Book ও school noun এবং beautiful adjective।",
-    example: "The boy can jump high."
+    answer: 3,
+    explanation: "Jump হলো মূল action verb, যা লাফ দেওয়ার কাজ প্রকাশ করে। Can হলো modal auxiliary verb।",
+    example: "The boy can jump over the small wall."
   },
   {
     id: "VER010",
     question: "“He runs every morning.” The word “runs” is a—",
     options: [
       "Noun",
+      "Verb",
       "Adjective",
-      "Adverb",
-      "Verb"
+      "Adverb"
     ],
-    answer: 3,
+    answer: 1,
     explanation: "Runs হলো verb, কারণ এটি He-এর দৌড়ানোর কাজ প্রকাশ করছে।",
     example: "She runs in the park every day."
   },
@@ -180,10 +181,10 @@ const quizData = [
     options: [
       "Singer",
       "Song",
-      "Beautiful",
-      "Sing"
+      "Sing",
+      "Beautiful"
     ],
-    answer: 3,
+    answer: 2,
     explanation: "Sing একটি verb, যা গান গাওয়ার কাজ প্রকাশ করে। Singer হলো noun এবং song-ও noun।",
     example: "They sing together at school."
   },
@@ -192,11 +193,11 @@ const quizData = [
     question: "In “She writes a letter,” “writes” expresses—",
     options: [
       "A person",
-      "An action",
       "A place",
-      "A quality"
+      "A quality",
+      "An action"
     ],
-    answer: 1,
+    answer: 3,
     explanation: "Writes একটি action verb। এটি চিঠি লেখার কাজ প্রকাশ করে।",
     example: "My mother writes a diary."
   },
@@ -205,11 +206,11 @@ const quizData = [
     question: "Which word is a verb?",
     options: [
       "Food",
-      "Hungry",
       "Eat",
+      "Hungry",
       "Quickly"
     ],
-    answer: 2,
+    answer: 1,
     explanation: "Eat একটি verb, যা খাওয়ার কাজ প্রকাশ করে। Food noun, hungry adjective এবং quickly adverb।",
     example: "We eat rice every day."
   },
@@ -219,10 +220,10 @@ const quizData = [
     options: [
       "students",
       "carefully",
-      "the",
-      "listen"
+      "listen",
+      "the"
     ],
-    answer: 3,
+    answer: 2,
     explanation: "Listen হলো verb, যা শোনার কাজ প্রকাশ করে। Carefully হলো adverb, যা listen ক্রিয়াকে বর্ণনা করছে।",
     example: "The children listen to their teacher."
   },
@@ -231,11 +232,11 @@ const quizData = [
     question: "Which sentence contains a verb of action?",
     options: [
       "He is happy.",
-      "She dances well.",
       "The sky is blue.",
-      "He is tall."
+      "He is tall.",
+      "She dances well."
     ],
-    answer: 1,
+    answer: 3,
     explanation: "She dances well বাক্যে dances একটি action verb, যা নাচার কাজ প্রকাশ করে।",
     example: "The girl dances beautifully."
   },
@@ -243,12 +244,12 @@ const quizData = [
     id: "VER016",
     question: "Which word is a verb in “We watch television”?",
     options: [
+      "watch",
       "We",
       "television",
-      "the",
-      "watch"
+      "the"
     ],
-    answer: 3,
+    answer: 0,
     explanation: "Watch হলো verb, যা টেলিভিশন দেখার কাজ প্রকাশ করছে। We হলো pronoun এবং television হলো noun।",
     example: "They watch movies on weekends."
   },
@@ -258,11 +259,11 @@ const quizData = [
     options: [
       "Knowledge",
       "Knowledgeable",
-      "Knowingness",
-      "Know"
+      "Know",
+      "Knowingly"
     ],
-    answer: 3,
-    explanation: "Know একটি verb, যা জানা বা বোঝার অবস্থা প্রকাশ করে। Knowledge হলো noun এবং knowledgeable হলো adjective।",
+    answer: 2,
+    explanation: "Know একটি verb, যা জানা বা বোঝার অবস্থা প্রকাশ করে। Knowledge হলো noun, knowledgeable adjective এবং knowingly adverb।",
     example: "I know the answer."
   },
   {
@@ -271,10 +272,10 @@ const quizData = [
     options: [
       "dog",
       "loudly",
-      "barks",
-      "the"
+      "the",
+      "barks"
     ],
-    answer: 2,
+    answer: 3,
     explanation: "Barks হলো verb, যা কুকুরের ঘেউ ঘেউ করার কাজ প্রকাশ করছে। Loudly হলো adverb।",
     example: "The dog barks at strangers."
   },
@@ -284,11 +285,11 @@ const quizData = [
     options: [
       "Laughter",
       "Laughable",
-      "Laughingness",
+      "Laughingly",
       "Laugh"
     ],
     answer: 3,
-    explanation: "Laugh একটি verb, যা হাসার কাজ প্রকাশ করে। Laughter হলো noun এবং laughable হলো adjective।",
+    explanation: "Laugh একটি verb, যা হাসার কাজ প্রকাশ করে। Laughter হলো noun, laughable adjective এবং laughingly adverb।",
     example: "The children laugh at the funny story."
   },
   {
@@ -297,14 +298,15 @@ const quizData = [
     options: [
       "Colour",
       "Number",
-      "Ownership",
-      "Action or state"
+      "Action or state",
+      "Ownership"
     ],
-    answer: 3,
+    answer: 2,
     explanation: "একটি বাক্যে verb প্রধানত কোনো কাজ বা অবস্থা প্রকাশ করে। এটি বাক্যের অর্থ সম্পূর্ণ করতে গুরুত্বপূর্ণ ভূমিকা রাখে।",
     example: "She feels happy today."
   }
 ];
+
 
 
 // ============================================================
