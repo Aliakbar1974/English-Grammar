@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122130680079435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122131304535435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -43,21 +43,19 @@ function playSound(soundName) {
 // ============================================================
 
 
-
-
 const quizData = [
   {
     id: "VER021",
     question: "What is a main verb?",
     options: [
-      "A word that always describes a noun",
-      "A conjunction",
-      "A verb that carries the main meaning of the sentence",
-      "An article"
+      "A word that describes a noun",
+      "A word that joins two sentences",
+      "A verb that expresses the main action or state",
+      "A word that comes before a noun"
     ],
     answer: 2,
-    explanation: "Main verb হলো বাক্যের প্রধান ক্রিয়া, যা বাক্যের মূল কাজ, ঘটনা বা অবস্থা প্রকাশ করে।",
-    example: "In 'Birds fly', 'fly' is the main verb."
+    explanation: "Main Verb হলো বাক্যের প্রধান ক্রিয়া, যা বাক্যের মূল কাজ, ঘটনা বা অবস্থা প্রকাশ করে।",
+    example: "In 'Birds fly', 'fly' is the main verb because it expresses the action."
   },
   {
     id: "VER022",
@@ -66,10 +64,10 @@ const quizData = [
       "sings",
       "beautifully",
       "She",
-      "None"
+      "None of these"
     ],
     answer: 0,
-    explanation: "এখানে 'sings' প্রধান ক্রিয়া, কারণ এটি She কী করে তা প্রকাশ করছে।",
+    explanation: "'sings' হলো বাক্যের Main Verb। এটি She কী করে তা প্রকাশ করে। 'beautifully' শব্দটি গান গাওয়ার ধরন বোঝায়।",
     example: "She sings beautifully. — এখানে 'sings' হলো main verb."
   },
   {
@@ -78,11 +76,11 @@ const quizData = [
     options: [
       "cricket",
       "They",
-      "the",
-      "play"
+      "play",
+      "None of these"
     ],
     answer: 3,
-    explanation: "এখানে 'play' প্রধান ক্রিয়া। এটি তারা কী করে তা প্রকাশ করে।",
+    explanation: "এখানে 'play' প্রধান ক্রিয়া, কারণ এটি তারা কী কাজ করে তা প্রকাশ করে।",
     example: "They play cricket. — এখানে 'play' হলো main verb."
   },
   {
@@ -95,7 +93,7 @@ const quizData = [
       "The tall boy"
     ],
     answer: 1,
-    explanation: "'He runs fast' একটি সম্পূর্ণ বাক্য এবং এখানে 'runs' হলো main verb। অন্য বিকল্পগুলোতে কোনো main verb নেই।",
+    explanation: "'He runs fast' একটি সম্পূর্ণ বাক্য। এখানে 'runs' হলো Main Verb, যা He-এর কাজ প্রকাশ করে। অন্য বিকল্পগুলোতে কোনো finite main verb নেই।",
     example: "He runs fast. — 'runs' বাক্যের প্রধান ক্রিয়া."
   },
   {
@@ -108,7 +106,7 @@ const quizData = [
       "Adjective"
     ],
     answer: 2,
-    explanation: "এখানে 'reads' হলো main verb, কারণ এটি রহিমের কাজ বা কার্যক্রম প্রকাশ করে।",
+    explanation: "'reads' হলো Main Verb, কারণ এটি রহিমের কাজ বা কার্যক্রম প্রকাশ করে।",
     example: "Rahim reads books. — 'reads' হলো main verb."
   },
   {
@@ -121,7 +119,7 @@ const quizData = [
       "opened"
     ],
     answer: 3,
-    explanation: "এখানে 'opened' প্রধান ক্রিয়া। এটি শিশুদের সম্পাদিত কাজটি প্রকাশ করে।",
+    explanation: "'opened' হলো প্রধান ক্রিয়া। এটি শিশুদের দরজা খোলার কাজটি প্রকাশ করে।",
     example: "The children opened the door. — 'opened' হলো main verb."
   },
   {
@@ -134,7 +132,7 @@ const quizData = [
       "day"
     ],
     answer: 0,
-    explanation: "'writes' হলো বাক্যের প্রধান ক্রিয়া। এটি She-এর প্রতিদিনের কাজ প্রকাশ করে।",
+    explanation: "'writes' হলো বাক্যের প্রধান ক্রিয়া। এটি She-এর প্রতিদিন লেখার কাজ প্রকাশ করে।",
     example: "She writes every day. — 'writes' হলো main verb."
   },
   {
@@ -144,15 +142,15 @@ const quizData = [
       "nests",
       "build",
       "Birds",
-      "None"
+      "None of these"
     ],
     answer: 1,
-    explanation: "এখানে 'build' প্রধান ক্রিয়া। এটি পাখিরা কী কাজ করে তা প্রকাশ করে।",
+    explanation: "'build' হলো প্রধান ক্রিয়া। এটি পাখিরা কী কাজ করে তা প্রকাশ করে।",
     example: "Birds build nests. — 'build' হলো main verb."
   },
   {
     id: "VER029",
-    question: "Which sentence has “eat” as the main verb?",
+    question: "Which sentence uses “eat” as its main verb?",
     options: [
       "Eating rice",
       "An eating habit",
@@ -160,7 +158,7 @@ const quizData = [
       "They eat rice."
     ],
     answer: 3,
-    explanation: "'They eat rice' বাক্যে 'eat' প্রধান ক্রিয়া হিসেবে ব্যবহৃত হয়েছে।",
+    explanation: "'They eat rice' বাক্যে 'eat' একটি finite verb হিসেবে ব্যবহৃত হয়েছে এবং এটিই বাক্যের Main Verb।",
     example: "They eat rice every day. — 'eat' হলো main verb."
   },
   {
@@ -186,7 +184,7 @@ const quizData = [
       "the"
     ],
     answer: 0,
-    explanation: "এখানে 'opened' প্রধান ক্রিয়া। এটি জানালা খোলার কাজটি প্রকাশ করে।",
+    explanation: "'opened' হলো প্রধান ক্রিয়া। এটি জানালা খোলার কাজটি প্রকাশ করে।",
     example: "He opened the window. — 'opened' হলো main verb."
   },
   {
@@ -196,7 +194,7 @@ const quizData = [
       "Dhaka",
       "visited",
       "We",
-      "None"
+      "None of these"
     ],
     answer: 1,
     explanation: "'visited' হলো বাক্যের প্রধান ক্রিয়া। এটি ঢাকায় ভ্রমণ করার কাজটি প্রকাশ করে।",
@@ -230,15 +228,15 @@ const quizData = [
   },
   {
     id: "VER035",
-    question: "Which sentence has “helped” as its main verb?",
+    question: "Which sentence uses “helped” as its main verb?",
     options: [
       "He helped me.",
-      "Helpful boy",
-      "Helping hand",
-      "Helpfulness"
+      "A helpful boy",
+      "A helping hand",
+      "His helpfulness"
     ],
     answer: 0,
-    explanation: "'He helped me' বাক্যে 'helped' প্রধান ক্রিয়া হিসেবে ব্যবহৃত হয়েছে।",
+    explanation: "'He helped me' বাক্যে 'helped' প্রধান ক্রিয়া হিসেবে ব্যবহৃত হয়েছে। অন্য বিকল্পগুলোতে 'help' শব্দটি ক্রিয়ার পরিবর্তিত রূপ বা বিশেষ্য/বিশেষণ হিসেবে ব্যবহৃত হয়েছে।",
     example: "He helped me with my homework. — 'helped' হলো main verb."
   },
   {
@@ -251,7 +249,7 @@ const quizData = [
       "a"
     ],
     answer: 1,
-    explanation: "'watched' হলো প্রধান ক্রিয়া। এটি সিনেমা দেখার কাজটি প্রকাশ করে।",
+    explanation: "'watched' হলো প্রধান ক্রিয়া। এটি তাদের সিনেমা দেখার কাজটি প্রকাশ করে।",
     example: "They watched a movie last night. — 'watched' হলো main verb."
   },
   {
@@ -269,7 +267,7 @@ const quizData = [
   },
   {
     id: "VER038",
-    question: "“The cat caught a mouse.” The main verb is—",
+    question: "In “The cat caught a mouse,” the main verb is—",
     options: [
       "cat",
       "mouse",
@@ -277,7 +275,7 @@ const quizData = [
       "caught"
     ],
     answer: 3,
-    explanation: "'caught' হলো প্রধান ক্রিয়া। এটি ইঁদুর ধরার কাজটি প্রকাশ করে।",
+    explanation: "'caught' হলো প্রধান ক্রিয়া। এটি ইঁদুর ধরার কাজটি প্রকাশ করে। 'Caught' হলো 'catch' verb-এর past form।",
     example: "The cat caught a mouse. — 'caught' হলো main verb."
   },
   {
@@ -303,7 +301,7 @@ const quizData = [
       "She"
     ],
     answer: 1,
-    explanation: "'bought' হলো বাক্যের প্রধান ক্রিয়া। এটি পোশাক কেনার কাজটি প্রকাশ করে।",
+    explanation: "'bought' হলো বাক্যের প্রধান ক্রিয়া। এটি পোশাক কেনার কাজটি প্রকাশ করে। 'Bought' হলো 'buy' verb-এর past form।",
     example: "She bought a new dress yesterday. — 'bought' হলো main verb."
   }
 ];
