@@ -79,7 +79,7 @@ const quizData = [
       "play",
       "None of these"
     ],
-    answer: 3,
+    answer: 2,
     explanation: "এখানে 'play' প্রধান ক্রিয়া, কারণ এটি তারা কী কাজ করে তা প্রকাশ করে।",
     example: "They play cricket. — এখানে 'play' হলো main verb."
   },
@@ -93,7 +93,7 @@ const quizData = [
       "The tall boy"
     ],
     answer: 1,
-    explanation: "'He runs fast' একটি সম্পূর্ণ বাক্য। এখানে 'runs' হলো Main Verb, যা He-এর কাজ প্রকাশ করে। অন্য বিকল্পগুলোতে কোনো finite main verb নেই।",
+    explanation: "'He runs fast' একটি সম্পূর্ণ বাক্য। এখানে 'runs' হলো Main Verb, যা He-এর কাজ প্রকাশ করে। অন্য বিকল্পগুলো সম্পূর্ণ বাক্য নয় এবং সেগুলোতে কোনো Main Verb নেই।",
     example: "He runs fast. — 'runs' বাক্যের প্রধান ক্রিয়া."
   },
   {
@@ -236,7 +236,7 @@ const quizData = [
       "His helpfulness"
     ],
     answer: 0,
-    explanation: "'He helped me' বাক্যে 'helped' প্রধান ক্রিয়া হিসেবে ব্যবহৃত হয়েছে। অন্য বিকল্পগুলোতে 'help' শব্দটি ক্রিয়ার পরিবর্তিত রূপ বা বিশেষ্য/বিশেষণ হিসেবে ব্যবহৃত হয়েছে।",
+    explanation: "'He helped me' বাক্যে 'helped' প্রধান ক্রিয়া হিসেবে ব্যবহৃত হয়েছে। অন্য বিকল্পগুলোতে 'helpful' বিশেষণ, 'helping' participle হিসেবে এবং 'helpfulness' বিশেষ্য হিসেবে ব্যবহৃত হয়েছে।",
     example: "He helped me with my homework. — 'helped' হলো main verb."
   },
   {
