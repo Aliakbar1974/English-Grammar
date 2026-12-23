@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122132079825435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122132215755435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -41,9 +41,6 @@ function playSound(soundName) {
 // QUIZ DATA
 // answer: 0 = A, 1 = B, 2 = C, 3 = D
 // ============================================================
-
-
-
 
 
 const quizData = [
@@ -140,7 +137,7 @@ const quizData = [
   },
   {
     id: "VER088",
-    question: "Which verb does NOT require a direct object in “The boy laughed”?",
+    question: "Which word is the intransitive verb in “The boy laughed”?",
     options: [
       "boy",
       "The",
@@ -231,7 +228,7 @@ const quizData = [
   },
   {
     id: "VER095",
-    question: "Which verb is transitive in “He kicked the ball”?",
+    question: "Which word is the transitive verb in “He kicked the ball”?",
     options: [
       "ball",
       "kicked",
