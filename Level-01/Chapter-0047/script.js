@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122132215755435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122132518059435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -54,7 +54,7 @@ const quizData = [
       "A conjunction"
     ],
     answer: 2,
-    explanation: "Linking Verb মূলত Subject-কে তার Subject Complement-এর সঙ্গে যুক্ত করে। Subject Complement সাধারণত Subject সম্পর্কে অতিরিক্ত তথ্য দেয়।",
+    explanation: "Linking Verb মূলত Subject-কে Subject Complement-এর সঙ্গে যুক্ত করে। Subject Complement Subject-এর পরিচয়, অবস্থা বা বৈশিষ্ট্য প্রকাশ করে।",
     example: "She is intelligent. এখানে 'is' Subject 'She'-কে Complement 'intelligent'-এর সঙ্গে যুক্ত করেছে।"
   },
   {
@@ -72,7 +72,7 @@ const quizData = [
   },
   {
     id: "VER108",
-    question: "In “He is happy,” “is” is a—",
+    question: "In “He is happy,” “is” functions as a—",
     options: [
       "Transitive verb",
       "Noun",
@@ -80,7 +80,7 @@ const quizData = [
       "Linking verb"
     ],
     answer: 3,
-    explanation: "বাক্যে 'is' Subject 'He'-কে তার অবস্থা প্রকাশকারী Adjective 'happy'-এর সঙ্গে যুক্ত করেছে। তাই এটি Linking Verb।",
+    explanation: "এখানে 'is' Subject 'He'-কে তার অবস্থা প্রকাশকারী Adjective 'happy'-এর সঙ্গে যুক্ত করেছে। তাই এটি Linking Verb।",
     example: "She is beautiful. এখানে 'is' একটি Linking Verb।"
   },
   {
@@ -93,7 +93,7 @@ const quizData = [
       "They built a house."
     ],
     answer: 1,
-    explanation: "'Became' Subject 'She'-এর অবস্থা পরিবর্তন বোঝাচ্ছে এবং তাকে Adjective 'angry'-এর সঙ্গে যুক্ত করছে। তাই এটি Linking Verb।",
+    explanation: "'Became' Subject 'She'-এর অবস্থার পরিবর্তন বোঝাচ্ছে এবং তাকে Adjective 'angry'-এর সঙ্গে যুক্ত করছে। তাই এটি Linking Verb।",
     example: "The boy became excited. এখানে 'became' Linking Verb।"
   },
   {
@@ -101,12 +101,12 @@ const quizData = [
     question: "In “The soup tastes delicious,” “tastes” functions as a—",
     options: [
       "Transitive verb",
-      "Modal",
+      "Modal verb",
       "Linking verb",
       "Noun"
     ],
     answer: 2,
-    explanation: "এখানে 'tastes' স্যুপের স্বাদ বা বৈশিষ্ট্য প্রকাশ করছে এবং Subject-কে 'delicious' Adjective-এর সঙ্গে যুক্ত করছে।",
+    explanation: "এখানে 'tastes' স্যুপের স্বাদ বা বৈশিষ্ট্য প্রকাশ করছে এবং Subject-কে Adjective 'delicious'-এর সঙ্গে যুক্ত করছে।",
     example: "The cake tastes sweet. এখানে 'tastes' Linking Verb।"
   },
   {
@@ -145,7 +145,7 @@ const quizData = [
       "I feel happy."
     ],
     answer: 3,
-    explanation: "'I feel happy' বাক্যে 'feel' Subject-এর মানসিক অবস্থা প্রকাশ করছে এবং 'happy' Adjective-এর সঙ্গে যুক্ত করছে। তাই এটি Linking Verb।",
+    explanation: "'I feel happy' বাক্যে 'feel' Subject-এর অনুভূতি বা অবস্থা প্রকাশ করছে এবং Adjective 'happy'-এর সঙ্গে Subject-কে যুক্ত করছে।",
     example: "She feels tired. এখানে 'feels' Linking Verb।"
   },
   {
@@ -158,12 +158,12 @@ const quizData = [
       "She looks at the picture."
     ],
     answer: 0,
-    explanation: "'She looks tired' বাক্যে 'looks' Subject-এর অবস্থা প্রকাশ করছে। এখানে এটি 'tired' Adjective-এর সঙ্গে Subject-কে যুক্ত করেছে।",
+    explanation: "'She looks tired' বাক্যে 'looks' Subject-এর অবস্থা প্রকাশ করছে এবং Adjective 'tired'-এর সঙ্গে Subject-কে যুক্ত করেছে।",
     example: "He looks happy. এখানে 'looks' Linking Verb।"
   },
   {
     id: "VER115",
-    question: "Which sentence is correct?",
+    question: "Which sentence correctly uses a linking verb followed by an adjective?",
     options: [
       "The flower sweet smells.",
       "The flower is smell sweet.",
@@ -171,8 +171,8 @@ const quizData = [
       "The flower smells sweetly."
     ],
     answer: 2,
-    explanation: "Linking Verb 'smells'-এর পরে Subject-এর বৈশিষ্ট্য বোঝাতে Adjective 'sweet' ব্যবহৃত হয়েছে। তাই বাক্যটি সঠিক।",
-    example: "The food smells delicious. এখানে 'delicious' একটি Adjective।"
+    explanation: "'The flower smells sweet' বাক্যে 'smells' Linking Verb এবং 'sweet' Adjective হিসেবে ব্যবহৃত হয়েছে। Adjective-টি ফুলের বৈশিষ্ট্য প্রকাশ করছে।",
+    example: "The food smells delicious. এখানে 'smells' Linking Verb এবং 'delicious' Adjective।"
   },
   {
     id: "VER116",
@@ -184,7 +184,7 @@ const quizData = [
       "Adverb"
     ],
     answer: 1,
-    explanation: "'Became' Subject 'He'-এর পরিচয় প্রকাশকারী Noun Phrase 'a doctor'-এর সঙ্গে Subject-কে যুক্ত করেছে। তাই এটি Linking Verb।",
+    explanation: "'Became' Subject 'He'-কে তার পরিচয় প্রকাশকারী Noun Phrase 'a doctor'-এর সঙ্গে যুক্ত করেছে। তাই এটি Linking Verb।",
     example: "She became a teacher. এখানে 'became' Linking Verb।"
   },
   {
@@ -206,11 +206,11 @@ const quizData = [
     options: [
       "Linking verb",
       "Transitive verb",
-      "Modal",
+      "Modal verb",
       "Noun"
     ],
     answer: 0,
-    explanation: "'Seems' Subject 'She'-এর অবস্থা বা ধারণা প্রকাশকারী Adjective 'happy'-এর সঙ্গে Subject-কে যুক্ত করেছে।",
+    explanation: "'Seems' Subject 'She'-কে তার অবস্থা প্রকাশকারী Adjective 'happy'-এর সঙ্গে যুক্ত করেছে। তাই এটি Linking Verb।",
     example: "The task seems difficult. এখানে 'seems' Linking Verb।"
   },
   {
@@ -275,7 +275,7 @@ const quizData = [
       "The child grew vegetables."
     ],
     answer: 2,
-    explanation: "'The child grew tired' বাক্যে 'grew' Subject-এর অবস্থার পরিবর্তন বোঝাচ্ছে এবং 'tired' Adjective-এর সঙ্গে যুক্ত করছে।",
+    explanation: "'The child grew tired' বাক্যে 'grew' Subject-এর অবস্থার পরিবর্তন বোঝাচ্ছে এবং Adjective 'tired'-এর সঙ্গে Subject-কে যুক্ত করছে।",
     example: "The weather grew colder. এখানে 'grew' Linking Verb।"
   },
   {
@@ -288,7 +288,7 @@ const quizData = [
       "He turned the page."
     ],
     answer: 1,
-    explanation: "'The leaves turned yellow' বাক্যে 'turned' পাতার রঙের পরিবর্তন বোঝাচ্ছে এবং 'yellow' Adjective-এর সঙ্গে Subject-কে যুক্ত করছে।",
+    explanation: "'The leaves turned yellow' বাক্যে 'turned' পাতার রঙের পরিবর্তন বোঝাচ্ছে এবং Adjective 'yellow'-এর সঙ্গে Subject-কে যুক্ত করছে।",
     example: "The sky turned dark. এখানে 'turned' Linking Verb।"
   },
   {
