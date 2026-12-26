@@ -10,7 +10,7 @@
 
 // Facebook post URL
 const FACEBOOK_POST_URL =
-    "https://www.facebook.com/photo/?fbid=122132518059435742&set=a.122102731923435742";
+    "https://www.facebook.com/photo/?fbid=122132657325435742&set=a.122102731923435742";
 
 // ============================================================
 // SOUND ENGINE
@@ -41,7 +41,6 @@ function playSound(soundName) {
 // QUIZ DATA
 // answer: 0 = A, 1 = B, 2 = C, 3 = D
 // ============================================================
-
 
 
 const quizData = [
@@ -80,8 +79,8 @@ const quizData = [
   {
     id: "VER130",
     question: "What is the -ing form of “go”?",
-    options: ["Goes", "Gone", "Going", "Went"],
-    answer: 2,
+    options: ["Going", "Goes", "Gone", "Went"],
+    answer: 0,
     explanation: "'Go' Verb-এর সঙ্গে -ing যুক্ত করলে 'Going' হয়। এটি Continuous Tense-এ ব্যবহৃত হয়।",
     example: "She is going to school. এখানে 'going' হলো -ing Form।"
   },
@@ -104,8 +103,8 @@ const quizData = [
   {
     id: "VER133",
     question: "What is the past participle of “eat”?",
-    options: ["Eating", "Eats", "Eaten", "Ate"],
-    answer: 2,
+    options: ["Eating", "Eaten", "Eats", "Ate"],
+    answer: 1,
     explanation: "'Eat' Verb-এর Past Participle হলো 'Eaten'। এটি Perfect Tense-এ ব্যবহৃত হয়।",
     example: "She has eaten breakfast. এখানে 'eaten' Past Participle।"
   },
@@ -184,8 +183,8 @@ const quizData = [
   {
     id: "VER143",
     question: "What is the past form of “drink”?",
-    options: ["Drunk", "Drinking", "Drank", "Drinks"],
-    answer: 2,
+    options: ["Drank", "Drunk", "Drinking", "Drinks"],
+    answer: 0,
     explanation: "'Drink' একটি Irregular Verb। এর Past Form হলো 'Drank'।",
     example: "I drink water. Yesterday, I drank water."
   },
